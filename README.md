@@ -1,8 +1,8 @@
-# Temple Explorer Assessment (Phase 1)
+# Temple Explorer Assessment (Stage 1)
 
-Phase 1 (Patch 1) assets for the AIRIDEV 3D Artist Internship technical assessment (casual mobile game environment). Only the modular floor tile patch is included in this repository so far.
+Stage 1: (Stage 1) assets for the AIRIDEV 3D Artist Internship technical assessment (casual mobile game environment). Only the modular floor tile patch is included in this repository so far.
 
-## Included Files (`phase-1-floor/`)
+## Included Files (`Stage-1-floor/`)
 - `temple_patch1.blend` — Blender source file for Patch 1
 - `SM_FloorTile.fbx` — Exported floor tile mesh
 - `patch1_floor.py` — Script used for floor tile generation/setup
