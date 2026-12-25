@@ -17,3 +17,6 @@
 
 - **Stage 6 (`stage-6-rig/`):**
   - `patch6_rig.py` — Scripted rigging/setup (record any external rigs, AI outputs, or downloaded textures used in `explorer_rig.blend`, `SK_Explorer.fbx`, or `T_Explorer_Palette.png`).
+
+- **Stage 7 (`stage-7-anim/`):**
+  - `patch7_anim.py` — Scripted animation setup/export (confirm Idle, Walk, and Run loops are hand-keyed with no disallowed downloaded animations, and note any external references).
