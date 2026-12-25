@@ -14,3 +14,6 @@
 
 - **Stage 5 (`stage-5-character/`):**
   - `patch5_character.py` — Scripted character setup/generation (record any external meshes, AI outputs, or downloaded textures used in `explorer_model.blend`).
+
+- **Stage 6 (`stage-6-rig/`):**
+  - `patch6_rig.py` — Scripted rigging/setup (record any external rigs, AI outputs, or downloaded textures used in `explorer_rig.blend`, `SK_Explorer.fbx`, or `T_Explorer_Palette.png`).
