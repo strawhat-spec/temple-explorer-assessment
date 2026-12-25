@@ -4,12 +4,13 @@ Progress files for the AIRIDEV 3D Artist Internship technical assessment (casual
 
 ## Stages
 - `stage-1-floor/` — Stage 1 (Patch 1) floor tile assets
-- `stage-2-wall/` — Stage 2 (Patch 2) wall and updated floor tile assets:
-  - `temple_patch2.blend` — Blender source file
-  - `SM_Wall.fbx` — Modular wall mesh
-  - `SM_FloorTile.fbx` — Updated floor tile mesh
-  - `patch2_wall.py` — Script used for wall setup/generation
-  - `patch2_preview.png` — Preview render
+- `stage-2-wall/` — Stage 2 (Patch 2) wall and updated floor tile assets
+- `stage-3-door-pillar/` — Stage 3 (Patch 3) doorway and pillar assets:
+  - `temple_patch3.blend` — Blender source file
+  - `SM_Doorway.fbx` — Modular doorway mesh
+  - `SM_Pillar.fbx` — Modular pillar mesh
+  - `patch3_door_pillar.py` — Script used for doorway and pillar setup/generation
+  - `patch3_preview.png` — Preview render
 
 ## Asset Notes
 See `assets/list.md` for external, downloaded, or script-generated asset tracking.
